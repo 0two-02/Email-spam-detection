@@ -169,15 +169,9 @@ Not Spam Email ✅
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Nikita Deshmukh**
 
-- GitHub: https://github.com/your-username
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
+- GitHub: https://github.com/0two-02
 
 ⭐ If you find this project useful, consider giving it a star on GitHub\!
 
